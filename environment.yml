@@ -1,0 +1,24 @@
+name: cacao-badnavirus-workflows
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bowtie2
+  - bowtie
+  - bwa
+  - samtools
+  - bcftools
+  - bedtools
+  - blast
+  - seqkit
+  - seqtk
+  - porechop
+  - flye
+  - minimap2
+  - syri
+  - cutadapt
+  - r-base>=4.3
+  - bioconductor-deseq2
+  - bioconductor-rsamtools
+  - r-ggplot2
+  - r-pheatmap

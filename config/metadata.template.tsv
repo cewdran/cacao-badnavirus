@@ -1,0 +1,4 @@
+sample_id	infection_status	genotype
+sample_01	infected	genotype_A
+sample_02	control	genotype_A
+

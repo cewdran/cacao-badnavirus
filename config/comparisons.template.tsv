@@ -1,0 +1,3 @@
+comparison_id	factor	numerator	denominator
+infected_vs_control	infection_status	infected	control
+
